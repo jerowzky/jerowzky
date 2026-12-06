@@ -37,7 +37,7 @@
       "widgetId": "languages",
       "name": "Languages Widget",
       "position": {
-        "x": 0,
+        "x": 16,
         "y": 742
       },
       "size": {
@@ -106,7 +106,7 @@
       "name": "Asciiprofile-portrait Widget",
       "position": {
         "x": 16,
-        "y": 84
+        "y": 92
       },
       "size": {
         "width": 304,
@@ -13003,7 +13003,7 @@
     "fontFamily": "JetBrains Mono",
     "borderRadius": 5,
     "padding": 0,
-    "themeMode": "auto",
+    "themeMode": "dark",
     "templateStyle": "native",
     "transparentBackground": false
   },
