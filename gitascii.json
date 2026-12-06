@@ -4,20 +4,29 @@
       "widgetId": "terminal-info",
       "name": "Terminal-info Widget",
       "position": {
-        "x": 312,
-        "y": 308
+        "x": 332,
+        "y": 128
       },
       "size": {
-        "width": 472,
-        "height": 296
+        "width": 452,
+        "height": 190
       },
       "config": {
         "headerColor": "#06d395",
         "labelColor": "#b8c0bc",
         "dotColor": "#4d3a66",
         "valueColor": "#e6fbfb",
-        "statsValColor": "#55ffff",
-        "dividerColor": "#2d1f3f"
+        "statsValColor": "#25d395",
+        "dividerColor": "#2d1f3f",
+        "showPronouns": false,
+        "showStatus": false,
+        "showWebsite": true,
+        "showTwitter": false,
+        "showEmail": false,
+        "showFollowers": false,
+        "showStars": false,
+        "showHighlights": false,
+        "showLanguages": true
       },
       "locked": false,
       "visible": true,
@@ -29,13 +38,23 @@
       "name": "Languages Widget",
       "position": {
         "x": 16,
-        "y": 612
+        "y": 746
       },
       "size": {
-        "width": 520,
-        "height": 160
+        "width": 496,
+        "height": 208
       },
-      "config": {},
+      "config": {
+        "showTitle": true,
+        "langsCount": 10,
+        "showPercentage": true,
+        "langsLayout": "bars",
+        "hideDecorations": true,
+        "hideLangsArr": [
+          "HTML"
+        ],
+        "hideLangs": "HTML"
+      },
       "locked": false,
       "visible": true,
       "zIndex": 4,
@@ -45,12 +64,12 @@
       "widgetId": "tech-stack",
       "name": "Tech-stack Widget",
       "position": {
-        "x": 544,
-        "y": 608
+        "x": 332,
+        "y": 328
       },
       "size": {
-        "width": 240,
-        "height": 160
+        "width": 452,
+        "height": 142
       },
       "config": {
         "selectedTechs": [
@@ -59,12 +78,17 @@
           "html",
           "css",
           "py",
-          "rust",
-          "go",
-          "cpp"
+          "r",
+          "nextjs",
+          "react",
+          "java",
+          "php"
         ],
         "theme": "dark",
-        "perLine": 4
+        "perLine": 5,
+        "textColor": "#7a7a7a",
+        "showTitle": true,
+        "customTitle": "TECH STACK"
       },
       "locked": false,
       "visible": true,
@@ -77,11 +101,11 @@
       "name": "Asciiprofile-portrait Widget",
       "position": {
         "x": 16,
-        "y": 264
+        "y": 84
       },
       "size": {
-        "width": 288,
-        "height": 368
+        "width": 304,
+        "height": 416
       },
       "config": {
         "accentColor": "#06d395",
@@ -11566,38 +11590,80 @@
         ],
         "cols": 150,
         "rows": 75,
-        "borderColor": "#252525"
+        "borderColor": "#252525",
+        "hideBorder": false
       },
       "locked": false,
       "visible": true,
       "zIndex": 7
     },
     {
-      "instanceId": "widget_03b94b7a-c2c4-4aff-aa70-5536f76b5ea0",
-      "widgetId": "controlplane-command-deck",
-      "name": "Controlplane-command-deck Widget",
+      "instanceId": "widget_1bd1fbae-0021-403f-9f43-ca1391a92df0",
+      "widgetId": "contribution-snake",
+      "name": "Contribution-snake Widget",
       "position": {
         "x": 16,
-        "y": 4
+        "y": 480
       },
       "size": {
         "width": 768,
-        "height": 300
+        "height": 250
       },
       "config": {
-        "layoutType": "hero",
-        "accentColor": "#06d395",
-        "secondaryColor": "#b8c0bc",
-        "repoSortBy": "forks",
-        "selectedRepos": [
-          "PetShopApp",
-          "tic-tac-toe",
-          "sinalhan-document-issuance-system",
-          "incident-report-management-system",
-          "jerowzky",
-          "jacliner-bus-reservation_system"
+        "showTitle": false
+      },
+      "locked": false,
+      "visible": true,
+      "zIndex": 5
+    },
+    {
+      "instanceId": "widget_241d26ff-4e35-4b4a-be0a-644203f36edc",
+      "widgetId": "header",
+      "name": "Header Widget",
+      "position": {
+        "x": 16,
+        "y": 26
+      },
+      "size": {
+        "width": 768,
+        "height": 90
+      },
+      "config": {
+        "accentColor": "#06d395"
+      },
+      "locked": false,
+      "visible": true,
+      "zIndex": 6
+    },
+    {
+      "instanceId": "widget_94590c49-7612-4c11-8384-0a6c8963ac28",
+      "widgetId": "ascii-text",
+      "name": "Ascii-text Widget",
+      "position": {
+        "x": 528,
+        "y": 748
+      },
+      "size": {
+        "width": 248,
+        "height": 206
+      },
+      "config": {
+        "customText": "FJ",
+        "asciiFont": "block",
+        "charSpacing": 1,
+        "fontSize": 12,
+        "charset": "default",
+        "customCharset": "",
+        "asciiLines": [
+          "████████ ████████",
+          "██          ██   ",
+          "██████      ██   ",
+          "██       ██  ██  ",
+          "██        ▀██▀   "
         ],
-        "maxRepos": 6
+        "accentColor": "#03a271",
+        "detail": "ultra",
+        "cols": 150
       },
       "locked": false,
       "visible": true,
