@@ -29,7 +29,7 @@
     }
   </style>
 
-  <rect class="gitascii-canvas-bg" width="800" height="986" fill="#ffffff" rx="5" />
+  <rect class="" width="800" height="986" fill="#ffffff" rx="5" />
 
   
     <g transform="translate(332, 127)" id="widget-widget_1796550738014_2">
@@ -51,7 +51,7 @@
     </g>
   
 
-    <g transform="translate(0, 754)" id="widget-widget_1796550738014_3">
+    <g transform="translate(16, 742)" id="widget-widget_1796550738014_3">
 
       
       
@@ -59,55 +59,50 @@
       
       
     <text x="24" y="32" font-family="'Inter Tight', sans-serif" font-size="11" font-weight="500" fill="#7a7a7a" letter-spacing="2">[ TOP LANGUAGES ]</text>
-    <rect x="24" y="52" width="99.55555555555554" height="8" fill="#f1e05a" rx="2" /><rect x="123.55555555555554" y="52" width="66.37037037037037" height="8" fill="#563d7c" rx="2" /><rect x="189.92592592592592" y="52" width="49.77777777777777" height="8" fill="#3178c6" rx="2" /><rect x="239.7037037037037" y="52" width="49.77777777777777" height="8" fill="#4F5D95" rx="2" /><rect x="289.48148148148147" y="52" width="33.18518518518518" height="8" fill="#c5ff4a" rx="2" /><rect x="322.66666666666663" y="52" width="33.18518518518518" height="8" fill="#3572A5" rx="2" /><rect x="355.8518518518518" y="52" width="33.18518518518518" height="8" fill="#c5ff4a" rx="2" /><rect x="389.03703703703695" y="52" width="33.18518518518518" height="8" fill="#c5ff4a" rx="2" /><rect x="422.2222222222221" y="52" width="33.18518518518518" height="8" fill="#89e051" rx="2" /><rect x="455.4074074074073" y="52" width="16.59259259259259" height="8" fill="#c5ff4a" rx="2" />
+    <rect x="24" y="52" width="134.4" height="8" fill="#f1e05a" rx="2" /><rect x="158.4" y="52" width="67.2" height="8" fill="#3178c6" rx="2" /><rect x="225.60000000000002" y="52" width="67.2" height="8" fill="#4F5D95" rx="2" /><rect x="292.8" y="52" width="44.800000000000004" height="8" fill="#c5ff4a" rx="2" /><rect x="337.6" y="52" width="44.800000000000004" height="8" fill="#3572A5" rx="2" /><rect x="382.40000000000003" y="52" width="22.400000000000002" height="8" fill="#c5ff4a" rx="2" /><rect x="404.8" y="52" width="22.400000000000002" height="8" fill="#c5ff4a" rx="2" /><rect x="427.2" y="52" width="22.400000000000002" height="8" fill="#b07219" rx="2" /><rect x="449.59999999999997" y="52" width="22.400000000000002" height="8" fill="#c5ff4a" rx="2" />
       <g transform="translate(24, 80)">
         <circle cx="6" cy="-4" r="4" fill="#f1e05a" />
-        <text x="16" y="0" font-family="'Inter Tight', sans-serif" font-size="12" fill="#e5e5e5">JavaScript <tspan fill="#7a7a7a">22%</tspan></text>
+        <text x="16" y="0" font-family="'Inter Tight', sans-serif" font-size="12" fill="#e5e5e5">JavaScript <tspan fill="#7a7a7a">30%</tspan></text>
       </g>
     
       <g transform="translate(248, 80)">
-        <circle cx="6" cy="-4" r="4" fill="#563d7c" />
-        <text x="16" y="0" font-family="'Inter Tight', sans-serif" font-size="12" fill="#e5e5e5">CSS <tspan fill="#7a7a7a">15%</tspan></text>
+        <circle cx="6" cy="-4" r="4" fill="#3178c6" />
+        <text x="16" y="0" font-family="'Inter Tight', sans-serif" font-size="12" fill="#e5e5e5">TypeScript <tspan fill="#7a7a7a">15%</tspan></text>
       </g>
     
       <g transform="translate(24, 104)">
-        <circle cx="6" cy="-4" r="4" fill="#3178c6" />
-        <text x="16" y="0" font-family="'Inter Tight', sans-serif" font-size="12" fill="#e5e5e5">TypeScript <tspan fill="#7a7a7a">11%</tspan></text>
+        <circle cx="6" cy="-4" r="4" fill="#4F5D95" />
+        <text x="16" y="0" font-family="'Inter Tight', sans-serif" font-size="12" fill="#e5e5e5">PHP <tspan fill="#7a7a7a">15%</tspan></text>
       </g>
     
       <g transform="translate(248, 104)">
-        <circle cx="6" cy="-4" r="4" fill="#4F5D95" />
-        <text x="16" y="0" font-family="'Inter Tight', sans-serif" font-size="12" fill="#e5e5e5">PHP <tspan fill="#7a7a7a">11%</tspan></text>
+        <circle cx="6" cy="-4" r="4" fill="#c5ff4a" />
+        <text x="16" y="0" font-family="'Inter Tight', sans-serif" font-size="12" fill="#e5e5e5">R <tspan fill="#7a7a7a">10%</tspan></text>
       </g>
     
       <g transform="translate(24, 128)">
-        <circle cx="6" cy="-4" r="4" fill="#c5ff4a" />
-        <text x="16" y="0" font-family="'Inter Tight', sans-serif" font-size="12" fill="#e5e5e5">R <tspan fill="#7a7a7a">7%</tspan></text>
+        <circle cx="6" cy="-4" r="4" fill="#3572A5" />
+        <text x="16" y="0" font-family="'Inter Tight', sans-serif" font-size="12" fill="#e5e5e5">Python <tspan fill="#7a7a7a">10%</tspan></text>
       </g>
     
       <g transform="translate(248, 128)">
-        <circle cx="6" cy="-4" r="4" fill="#3572A5" />
-        <text x="16" y="0" font-family="'Inter Tight', sans-serif" font-size="12" fill="#e5e5e5">Python <tspan fill="#7a7a7a">7%</tspan></text>
+        <circle cx="6" cy="-4" r="4" fill="#c5ff4a" />
+        <text x="16" y="0" font-family="'Inter Tight', sans-serif" font-size="12" fill="#e5e5e5">GLSL <tspan fill="#7a7a7a">5%</tspan></text>
       </g>
     
       <g transform="translate(24, 152)">
         <circle cx="6" cy="-4" r="4" fill="#c5ff4a" />
-        <text x="16" y="0" font-family="'Inter Tight', sans-serif" font-size="12" fill="#e5e5e5">Hack <tspan fill="#7a7a7a">7%</tspan></text>
+        <text x="16" y="0" font-family="'Inter Tight', sans-serif" font-size="12" fill="#e5e5e5">Dockerfile <tspan fill="#7a7a7a">5%</tspan></text>
       </g>
     
       <g transform="translate(248, 152)">
-        <circle cx="6" cy="-4" r="4" fill="#c5ff4a" />
-        <text x="16" y="0" font-family="'Inter Tight', sans-serif" font-size="12" fill="#e5e5e5">SCSS <tspan fill="#7a7a7a">7%</tspan></text>
+        <circle cx="6" cy="-4" r="4" fill="#b07219" />
+        <text x="16" y="0" font-family="'Inter Tight', sans-serif" font-size="12" fill="#e5e5e5">Java <tspan fill="#7a7a7a">5%</tspan></text>
       </g>
     
       <g transform="translate(24, 176)">
-        <circle cx="6" cy="-4" r="4" fill="#89e051" />
-        <text x="16" y="0" font-family="'Inter Tight', sans-serif" font-size="12" fill="#e5e5e5">Shell <tspan fill="#7a7a7a">7%</tspan></text>
-      </g>
-    
-      <g transform="translate(248, 176)">
         <circle cx="6" cy="-4" r="4" fill="#c5ff4a" />
-        <text x="16" y="0" font-family="'Inter Tight', sans-serif" font-size="12" fill="#e5e5e5">Batchfile <tspan fill="#7a7a7a">4%</tspan></text>
+        <text x="16" y="0" font-family="'Inter Tight', sans-serif" font-size="12" fill="#e5e5e5">PureBasic <tspan fill="#7a7a7a">5%</tspan></text>
       </g>
     
   
@@ -161,7 +156,7 @@
     </g>
   
 
-    <g transform="translate(16, 84)" id="widget-widget_13d06640-7941-4eb2-934a-cc8ddfcf6ddd">
+    <g transform="translate(16, 92)" id="widget-widget_13d06640-7941-4eb2-934a-cc8ddfcf6ddd">
 
       
       
