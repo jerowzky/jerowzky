@@ -56,9 +56,12 @@
           "SCSS",
           "Shell",
           "Batchfile",
-          "Hack"
+          "Hack",
+          "Dockerfile",
+          "PureBasic",
+          "GLSL"
         ],
-        "hideLangs": "HTML,CSS,SCSS,Shell,Batchfile,Hack"
+        "hideLangs": "HTML,CSS,SCSS,Shell,Batchfile,Hack,Dockerfile,PureBasic,GLSL"
       },
       "locked": false,
       "visible": true,
