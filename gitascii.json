@@ -1,40 +1,90 @@
 {
   "widgets": [
     {
-      "widgetId": "header",
-      "name": "Header Widget",
+      "widgetId": "terminal-info",
+      "name": "Terminal-info Widget",
       "position": {
-        "x": 0,
-        "y": 0
+        "x": 312,
+        "y": 308
       },
       "size": {
-        "width": 800,
-        "height": 90
+        "width": 472,
+        "height": 296
+      },
+      "config": {
+        "headerColor": "#06d395",
+        "labelColor": "#b8c0bc",
+        "dotColor": "#4d3a66",
+        "valueColor": "#e6fbfb",
+        "statsValColor": "#55ffff",
+        "dividerColor": "#2d1f3f"
+      },
+      "locked": false,
+      "visible": true,
+      "zIndex": 3,
+      "instanceId": "widget_1796550738014_2"
+    },
+    {
+      "widgetId": "languages",
+      "name": "Languages Widget",
+      "position": {
+        "x": 16,
+        "y": 612
+      },
+      "size": {
+        "width": 520,
+        "height": 160
       },
       "config": {},
       "locked": false,
       "visible": true,
-      "zIndex": 1,
-      "instanceId": "widget_1796550738013_0"
+      "zIndex": 4,
+      "instanceId": "widget_1796550738014_3"
     },
     {
-      "widgetId": "ascii-art",
-      "name": "Ascii-art Widget",
+      "widgetId": "tech-stack",
+      "name": "Tech-stack Widget",
       "position": {
-        "x": 0,
-        "y": 98
+        "x": 544,
+        "y": 608
       },
       "size": {
-        "width": 296,
-        "height": 296
+        "width": 240,
+        "height": 160
       },
       "config": {
-        "detail": "medium",
-        "cols": 150,
-        "charset": "dense",
-        "edgeEnhance": true,
-        "lockAspectRatio": true,
-        "rows": 75,
+        "selectedTechs": [
+          "js",
+          "ts",
+          "html",
+          "css",
+          "py",
+          "rust",
+          "go",
+          "cpp"
+        ],
+        "theme": "dark",
+        "perLine": 4
+      },
+      "locked": false,
+      "visible": true,
+      "zIndex": 6,
+      "instanceId": "widget_1796550738014_5"
+    },
+    {
+      "instanceId": "widget_13d06640-7941-4eb2-934a-cc8ddfcf6ddd",
+      "widgetId": "asciiprofile-portrait",
+      "name": "Asciiprofile-portrait Widget",
+      "position": {
+        "x": 16,
+        "y": 264
+      },
+      "size": {
+        "width": 288,
+        "height": 368
+      },
+      "config": {
+        "accentColor": "#06d395",
         "asciiText": [
           "                  `         `  ` ` `  `      ` ` ` ` `` ` `  `   ` ` ``````````` ` ` ` ` ``` `` `  `     ` ` ` ` `                                    ",
           "             `  `   ` ` `         ` `  ` ` `    `  `   `   `   `    `  ` `` ``  `    ` `` ` ` ` ` `   ` `   `  `    `                                 ",
@@ -11513,76 +11563,35 @@
             "#0f1010",
             "#0e0f0f"
           ]
-        ]
+        ],
+        "cols": 150,
+        "rows": 75,
+        "borderColor": "#252525"
       },
       "locked": false,
       "visible": true,
-      "zIndex": 2,
-      "instanceId": "widget_1796550738014_1"
+      "zIndex": 7
     },
     {
-      "widgetId": "terminal-info",
-      "name": "Terminal-info Widget",
+      "instanceId": "widget_03b94b7a-c2c4-4aff-aa70-5536f76b5ea0",
+      "widgetId": "controlplane-command-deck",
+      "name": "Controlplane-command-deck Widget",
       "position": {
-        "x": 296,
-        "y": 106
+        "x": 16,
+        "y": 4
       },
       "size": {
-        "width": 504,
-        "height": 296
-      },
-      "config": {},
-      "locked": false,
-      "visible": true,
-      "zIndex": 3,
-      "instanceId": "widget_1796550738014_2"
-    },
-    {
-      "widgetId": "languages",
-      "name": "Languages Widget",
-      "position": {
-        "x": 0,
-        "y": 402
-      },
-      "size": {
-        "width": 536,
-        "height": 160
-      },
-      "config": {},
-      "locked": false,
-      "visible": true,
-      "zIndex": 4,
-      "instanceId": "widget_1796550738014_3"
-    },
-    {
-      "widgetId": "tech-stack",
-      "name": "Tech-stack Widget",
-      "position": {
-        "x": 544,
-        "y": 402
-      },
-      "size": {
-        "width": 240,
-        "height": 160
+        "width": 768,
+        "height": 300
       },
       "config": {
-        "selectedTechs": [
-          "js",
-          "ts",
-          "html",
-          "css",
-          "py",
-          "rust",
-          "go",
-          "cpp"
-        ],
-        "theme": "dark",
-        "perLine": 4
+        "layoutType": "hero",
+        "accentColor": "#06d395",
+        "secondaryColor": "#b8c0bc"
       },
       "locked": false,
       "visible": true,
-      "zIndex": 6,
-      "instanceId": "widget_1796550738014_5"
+      "zIndex": 7
     }
   ],
   "globalStyles": {
@@ -11590,7 +11599,7 @@
     "textColor": "#e5e5e5",
     "accentColor": "#c5ff4a",
     "borderColor": "#252525",
-    "fontFamily": "'JetBrains Mono', monospace",
+    "fontFamily": "JetBrains Mono",
     "borderRadius": 0,
     "padding": 24,
     "themeMode": "dark",
