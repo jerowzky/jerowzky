@@ -38,7 +38,7 @@
       "name": "Languages Widget",
       "position": {
         "x": 0,
-        "y": 754
+        "y": 742
       },
       "size": {
         "width": 496,
@@ -51,9 +51,14 @@
         "langsLayout": "bars",
         "hideDecorations": true,
         "hideLangsArr": [
-          "HTML"
+          "HTML",
+          "CSS",
+          "SCSS",
+          "Shell",
+          "Batchfile",
+          "Hack"
         ],
-        "hideLangs": "HTML"
+        "hideLangs": "HTML,CSS,SCSS,Shell,Batchfile,Hack"
       },
       "locked": false,
       "visible": true,
