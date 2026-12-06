@@ -1,5 +1,5 @@
 
-<svg width="800" height="970" viewBox="0 0 800 970" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<svg width="800" height="986" viewBox="0 0 800 986" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
   <style>
     @import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&amp;family=Teko:wght@500;600;700&amp;family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&amp;family=Fira+Code:wght@300..700&amp;family=Inter+Tight:ital,wght@0,100..900;1,100..900&amp;family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&amp;family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&amp;family=Outfit:wght@100..900&amp;family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&amp;family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;family=PT+Serif:ital,wght@0,400;0,700;1,400;1,700&amp;family=Roboto:ital,wght@0,100..900;1,100..900&amp;family=Space+Grotesk:wght@300..700&amp;display=swap');
 
@@ -29,14 +29,14 @@
     }
   </style>
 
-  <rect class="" width="800" height="970" fill="#060606" rx="0" />
+  <rect class="gitascii-canvas-bg" width="800" height="986" fill="#0d1117" rx="5" />
 
   
-    <g transform="translate(332, 128)" id="widget-widget_1796550738014_2">
+    <g transform="translate(332, 127)" id="widget-widget_1796550738014_2">
 
       
       
-      <rect class="" x="0" y="0" width="452" height="190" fill="#060606" stroke="#252525" stroke-width="1" rx="0" />
+      <rect class="" x="0" y="0" width="452" height="190" fill="#060606" stroke="#252525" stroke-width="1" rx="5" />
       
       <text x="12" y="20" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#2d1f3f">─</tspan><tspan fill="#06d395"> jerowzky@github </tspan><tspan fill="#2d1f3f">────────────────────────────────</tspan></text>
 <text x="12" y="38" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#b8c0bc">. Uptime: </tspan><tspan fill="#4d3a66">.............</tspan><tspan fill="#e6fbfb"> 6 years, 2 months, 12 days</tspan></text>
@@ -51,11 +51,11 @@
     </g>
   
 
-    <g transform="translate(16, 746)" id="widget-widget_1796550738014_3">
+    <g transform="translate(0, 754)" id="widget-widget_1796550738014_3">
 
       
       
-      <rect class="" x="0" y="0" width="496" height="208" fill="#060606" stroke="#252525" stroke-width="1" rx="0" />
+      <rect class="" x="0" y="0" width="496" height="208" fill="#060606" stroke="#252525" stroke-width="1" rx="5" />
       
       
     <text x="24" y="32" font-family="'Inter Tight', sans-serif" font-size="11" font-weight="500" fill="#7a7a7a" letter-spacing="2">[ TOP LANGUAGES ]</text>
@@ -119,7 +119,7 @@
 
       
       
-      <rect class="" x="0" y="0" width="768" height="250" fill="#060606" stroke="#252525" stroke-width="1" rx="0" />
+      <rect class="" x="0" y="0" width="768" height="250" fill="#060606" stroke="#252525" stroke-width="1" rx="5" />
       
       
     
@@ -136,7 +136,7 @@
 
       
       
-      <rect class="" x="0" y="0" width="452" height="142" fill="#060606" stroke="#252525" stroke-width="1" rx="0" />
+      <rect class="" x="0" y="0" width="452" height="142" fill="#060606" stroke="#252525" stroke-width="1" rx="5" />
       
       
     <text x="24" y="32" font-family="JetBrains Mono" font-size="11" font-weight="500" fill="#7a7a7a" letter-spacing="2">TECH STACK</text>
@@ -150,7 +150,7 @@
 
       
       
-      <rect class="" x="0" y="0" width="768" height="90" fill="#060606" stroke="#252525" stroke-width="1" rx="0" />
+      <rect class="" x="0" y="0" width="768" height="90" fill="#060606" stroke="#252525" stroke-width="1" rx="5" />
       
       
     <text x="24" y="44" font-family="JetBrains Mono" font-size="28" font-weight="300" fill="#e5e5e5">Jeruh Fornal</text>
@@ -169,8 +169,8 @@
       
       <svg xmlns="http://www.w3.org/2000/svg" width="304" height="416" viewBox="0 0 370 400" preserveAspectRatio="xMidYMid meet" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
 <defs><linearGradient id="portrait-bg-widget_13d06640-7941-4eb2-934a-cc8ddfcf6ddd" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#060606"/><stop offset="1" stop-color="#0d1117"/></linearGradient></defs>
-<rect width="370" height="400" rx="12" fill="url(#portrait-bg-widget_13d06640-7941-4eb2-934a-cc8ddfcf6ddd)"/>
-<rect x="0.5" y="0.5" width="369" height="399" rx="12" fill="none" stroke="#252525" stroke-width="1"/>
+<rect width="370" height="400" rx="5" fill="url(#portrait-bg-widget_13d06640-7941-4eb2-934a-cc8ddfcf6ddd)"/>
+<rect x="0.5" y="0.5" width="369" height="399" rx="5" fill="none" stroke="#252525" stroke-width="1"/>
 <line x1="0" y1="30" x2="370" y2="30" stroke="#252525"/>
 <circle cx="20" cy="15" r="5" fill="#ff5f56"/>
 <circle cx="36" cy="15" r="5" fill="#ffbd2e"/>
@@ -409,19 +409,39 @@
     </g>
   
 
-    <g transform="translate(528, 748)" id="widget-widget_94590c49-7612-4c11-8384-0a6c8963ac28">
+    <g transform="translate(528, 730)" id="widget-widget_beacd14c-e504-475a-a080-0129a745dea5">
 
       
       
       
       
       
-    <svg x="16" y="16" width="216" height="174" viewBox="0 0 122.39999999999999 72" preserveAspectRatio="xMidYMid meet">
-      <text x="0.00 7.20 14.40 21.60 28.80 36.00 43.20 50.40 57.60 64.80 72.00 79.20 86.40 93.60 100.80 108.00 115.20" y="12.239999999999998" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, Courier, monospace" font-size="12" fill="#03a271" xml:space="preserve">████████ ████████</text>
-<text x="0.00 7.20 14.40 21.60 28.80 36.00 43.20 50.40 57.60 64.80 72.00 79.20 86.40 93.60 100.80 108.00 115.20" y="26.639999999999997" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, Courier, monospace" font-size="12" fill="#03a271" xml:space="preserve">██          ██   </text>
-<text x="0.00 7.20 14.40 21.60 28.80 36.00 43.20 50.40 57.60 64.80 72.00 79.20 86.40 93.60 100.80 108.00 115.20" y="41.04" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, Courier, monospace" font-size="12" fill="#03a271" xml:space="preserve">██████      ██   </text>
-<text x="0.00 7.20 14.40 21.60 28.80 36.00 43.20 50.40 57.60 64.80 72.00 79.20 86.40 93.60 100.80 108.00 115.20" y="55.44" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, Courier, monospace" font-size="12" fill="#03a271" xml:space="preserve">██       ██  ██  </text>
-<text x="0.00 7.20 14.40 21.60 28.80 36.00 43.20 50.40 57.60 64.80 72.00 79.20 86.40 93.60 100.80 108.00 115.20" y="69.83999999999999" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, Courier, monospace" font-size="12" fill="#03a271" xml:space="preserve">██        ▀██▀   </text>
+    <svg x="16" y="16" width="208" height="208" viewBox="0 0 261 250" preserveAspectRatio="xMidYMid meet">
+      <text x="0.00 5.22 10.44 15.66 20.88 26.10 31.32 36.54 41.76 46.98 52.20 57.42 62.64 67.86 73.08 78.30 83.52 88.74 93.96 99.18 104.40 109.62 114.84 120.06 125.28 130.50 135.72 140.94 146.16 151.38 156.60 161.82 167.04 172.26 177.48 182.70 187.92 193.14 198.36 203.58 208.80 214.02 219.24 224.46 229.68 234.90 240.12 245.34 250.56 255.78" y="8.5" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, Courier, monospace" font-size="9" fill="#06d395" xml:space="preserve">                                                  </text>
+<text x="0.00 5.22 10.44 15.66 20.88 26.10 31.32 36.54 41.76 46.98 52.20 57.42 62.64 67.86 73.08 78.30 83.52 88.74 93.96 99.18 104.40 109.62 114.84 120.06 125.28 130.50 135.72 140.94 146.16 151.38 156.60 161.82 167.04 172.26 177.48 182.70 187.92 193.14 198.36 203.58 208.80 214.02 219.24 224.46 229.68 234.90 240.12 245.34 250.56 255.78" y="18.5" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, Courier, monospace" font-size="9" fill="#06d395" xml:space="preserve">    _CYqPqqSS2]ayxxYZZenult33ff}{{iF|((77JT*&lt;&gt;&apos; ` </text>
+<text x="0.00 5.22 10.44 15.66 20.88 26.10 31.32 36.54 41.76 46.98 52.20 57.42 62.64 67.86 73.08 78.30 83.52 88.74 93.96 99.18 104.40 109.62 114.84 120.06 125.28 130.50 135.72 140.94 146.16 151.38 156.60 161.82 167.04 172.26 177.48 182.70 187.92 193.14 198.36 203.58 208.80 214.02 219.24 224.46 229.68 234.90 240.12 245.34 250.56 255.78" y="28.5" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, Courier, monospace" font-size="9" fill="#06d395" xml:space="preserve">  -)P@gXGOpVddh6kqSE2ayjYZoenult13ff}}{i(T()&lt;-.T{.</text>
+<text x="0.00 5.22 10.44 15.66 20.88 26.10 31.32 36.54 41.76 46.98 52.20 57.42 62.64 67.86 73.08 78.30 83.52 88.74 93.96 99.18 104.40 109.62 114.84 120.06 125.28 130.50 135.72 140.94 146.16 151.38 156.60 161.82 167.04 172.26 177.48 182.70 187.92 193.14 198.36 203.58 208.80 214.02 219.24 224.46 229.68 234.90 240.12 245.34 250.56 255.78" y="38.5" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, Courier, monospace" font-size="9" fill="#06d395" xml:space="preserve"> *YW&amp;qjxYYZooeen[ult1IIffC{iFF|(77))vvv}1i*^.7YRK^</text>
+<text x="0.00 5.22 10.44 15.66 20.88 26.10 31.32 36.54 41.76 46.98 52.20 57.42 62.64 67.86 73.08 78.30 83.52 88.74 93.96 99.18 104.40 109.62 114.84 120.06 125.28 130.50 135.72 140.94 146.16 151.38 156.60 161.82 167.04 172.26 177.48 182.70 187.92 193.14 198.36 203.58 208.80 214.02 219.24 224.46 229.68 234.90 240.12 245.34 250.56 255.78" y="48.5" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, Courier, monospace" font-size="9" fill="#06d395" xml:space="preserve"> d$EbGGOpVpHXAUbpV496PqwE]ayx5Zoe[ulllnic,-vyQ%Um^</text>
+<text x="0.00 5.22 10.44 15.66 20.88 26.10 31.32 36.54 41.76 46.98 52.20 57.42 62.64 67.86 73.08 78.30 83.52 88.74 93.96 99.18 104.40 109.62 114.84 120.06 125.28 130.50 135.72 140.94 146.16 151.38 156.60 161.82 167.04 172.26 177.48 182.70 187.92 193.14 198.36 203.58 208.80 214.02 219.24 224.46 229.68 234.90 240.12 245.34 250.56 255.78" y="58.5" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, Courier, monospace" font-size="9" fill="#06d395" xml:space="preserve">`SqqwSE2]a]5en[uutt13IfC{iiF||(7J))vvL*_-vjBQ6xkK^</text>
+<text x="0.00 5.22 10.44 15.66 20.88 26.10 31.32 36.54 41.76 46.98 52.20 57.42 62.64 67.86 73.08 78.30 83.52 88.74 93.96 99.18 104.40 109.62 114.84 120.06 125.28 130.50 135.72 140.94 146.16 151.38 156.60 161.82 167.04 172.26 177.48 182.70 187.92 193.14 198.36 203.58 208.80 214.02 219.24 224.46 229.68 234.90 240.12 245.34 250.56 255.78" y="68.5" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, Courier, monospace" font-size="9" fill="#06d395" xml:space="preserve">`F|vTLLsssz=_______:::::::&apos;&apos;&apos;&apos;&apos;&apos;&apos;&apos;-&apos;-- _u$MhxjjwU,</text>
+<text x="0.00 5.22 10.44 15.66 20.88 26.10 31.32 36.54 41.76 46.98 52.20 57.42 62.64 67.86 73.08 78.30 83.52 88.74 93.96 99.18 104.40 109.62 114.84 120.06 125.28 130.50 135.72 140.94 146.16 151.38 156.60 161.82 167.04 172.26 177.48 182.70 187.92 193.14 198.36 203.58 208.80 214.02 219.24 224.46 229.68 234.90 240.12 245.34 250.56 255.78" y="78.5" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, Courier, monospace" font-size="9" fill="#06d395" xml:space="preserve">`)?z/*crrr*_                          :f86YYxxYEO^</text>
+<text x="0.00 5.22 10.44 15.66 20.88 26.10 31.32 36.54 41.76 46.98 52.20 57.42 62.64 67.86 73.08 78.30 83.52 88.74 93.96 99.18 104.40 109.62 114.84 120.06 125.28 130.50 135.72 140.94 146.16 151.38 156.60 161.82 167.04 172.26 177.48 182.70 187.92 193.14 198.36 203.58 208.80 214.02 219.24 224.46 229.68 234.90 240.12 245.34 250.56 255.78" y="88.5" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, Courier, monospace" font-size="9" fill="#06d395" xml:space="preserve">`7T?z//*c/s&lt;=======;======;=;=&apos;       :fVaZ5YZZ]d,</text>
+<text x="0.00 5.22 10.44 15.66 20.88 26.10 31.32 36.54 41.76 46.98 52.20 57.42 62.64 67.86 73.08 78.30 83.52 88.74 93.96 99.18 104.40 109.62 114.84 120.06 125.28 130.50 135.72 140.94 146.16 151.38 156.60 161.82 167.04 172.26 177.48 182.70 187.92 193.14 198.36 203.58 208.80 214.02 219.24 224.46 229.68 234.90 240.12 245.34 250.56 255.78" y="98.5" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, Courier, monospace" font-size="9" fill="#06d395" xml:space="preserve">`|T??zz?)3Z5ZZZZZZZZZZ5ZZZZZ}c!:      :C9jZoeoejh,</text>
+<text x="0.00 5.22 10.44 15.66 20.88 26.10 31.32 36.54 41.76 46.98 52.20 57.42 62.64 67.86 73.08 78.30 83.52 88.74 93.96 99.18 104.40 109.62 114.84 120.06 125.28 130.50 135.72 140.94 146.16 151.38 156.60 161.82 167.04 172.26 177.48 182.70 187.92 193.14 198.36 203.58 208.80 214.02 219.24 224.46 229.68 234.90 240.12 245.34 250.56 255.78" y="108.5" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, Courier, monospace" font-size="9" fill="#06d395" xml:space="preserve">`iJLssJl249444V4VVVVVVVVVdEE6|:       :{PYnnnnnxk_</text>
+<text x="0.00 5.22 10.44 15.66 20.88 26.10 31.32 36.54 41.76 46.98 52.20 57.42 62.64 67.86 73.08 78.30 83.52 88.74 93.96 99.18 104.40 109.62 114.84 120.06 125.28 130.50 135.72 140.94 146.16 151.38 156.60 161.82 167.04 172.26 177.48 182.70 187.92 193.14 198.36 203.58 208.80 214.02 219.24 224.46 229.68 234.90 240.12 245.34 250.56 255.78" y="118.5" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, Courier, monospace" font-size="9" fill="#06d395" xml:space="preserve">`C7v|n29Seonnnnnnnnnnnnn2bUZT-        :FSouuuuuZw_</text>
+<text x="0.00 5.22 10.44 15.66 20.88 26.10 31.32 36.54 41.76 46.98 52.20 57.42 62.64 67.86 73.08 78.30 83.52 88.74 93.96 99.18 104.40 109.62 114.84 120.06 125.28 130.50 135.72 140.94 146.16 151.38 156.60 161.82 167.04 172.26 177.48 182.70 187.92 193.14 198.36 203.58 208.80 214.02 219.24 224.46 229.68 234.90 240.12 245.34 250.56 255.78" y="128.5" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, Courier, monospace" font-size="9" fill="#06d395" xml:space="preserve">`CCuS4EeoenjjyyyyyyyyyEbG[L&apos;          &apos;(2nt1t1tn]_</text>
+<text x="0.00 5.22 10.44 15.66 20.88 26.10 31.32 36.54 41.76 46.98 52.20 57.42 62.64 67.86 73.08 78.30 83.52 88.74 93.96 99.18 104.40 109.62 114.84 120.06 125.28 130.50 135.72 140.94 146.16 151.38 156.60 161.82 167.04 172.26 177.48 182.70 187.92 193.14 198.36 203.58 208.80 214.02 219.24 224.46 229.68 234.90 240.12 245.34 250.56 255.78" y="138.5" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, Courier, monospace" font-size="9" fill="#06d395" xml:space="preserve">`YPP]oZe[[xqEEEEESESEEE1s&apos;            &apos;7jl3333Iuj:</text>
+<text x="0.00 5.22 10.44 15.66 20.88 26.10 31.32 36.54 41.76 46.98 52.20 57.42 62.64 67.86 73.08 78.30 83.52 88.74 93.96 99.18 104.40 109.62 114.84 120.06 125.28 130.50 135.72 140.94 146.16 151.38 156.60 161.82 167.04 172.26 177.48 182.70 187.92 193.14 198.36 203.58 208.80 214.02 219.24 224.46 229.68 234.90 240.12 245.34 250.56 255.78" y="148.5" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, Courier, monospace" font-size="9" fill="#06d395" xml:space="preserve">`pSooen[unk{?zz??????z*.              &apos;)YtfIfIIlY:</text>
+<text x="0.00 5.22 10.44 15.66 20.88 26.10 31.32 36.54 41.76 46.98 52.20 57.42 62.64 67.86 73.08 78.30 83.52 88.74 93.96 99.18 104.40 109.62 114.84 120.06 125.28 130.50 135.72 140.94 146.16 151.38 156.60 161.82 167.04 172.26 177.48 182.70 187.92 193.14 198.36 203.58 208.80 214.02 219.24 224.46 229.68 234.90 240.12 245.34 250.56 255.78" y="158.5" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, Courier, monospace" font-size="9" fill="#06d395" xml:space="preserve">`9aen[ult[ET`                         &apos;vo3CCCCC3e:</text>
+<text x="0.00 5.22 10.44 15.66 20.88 26.10 31.32 36.54 41.76 46.98 52.20 57.42 62.64 67.86 73.08 78.30 83.52 88.74 93.96 99.18 104.40 109.62 114.84 120.06 125.28 130.50 135.72 140.94 146.16 151.38 156.60 161.82 167.04 172.26 177.48 182.70 187.92 193.14 198.36 203.58 208.80 214.02 219.24 224.46 229.68 234.90 240.12 245.34 250.56 255.78" y="168.5" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, Courier, monospace" font-size="9" fill="#06d395" xml:space="preserve">`kx[utt13taL                          -Ln}i{iiifu:</text>
+<text x="0.00 5.22 10.44 15.66 20.88 26.10 31.32 36.54 41.76 46.98 52.20 57.42 62.64 67.86 73.08 78.30 83.52 88.74 93.96 99.18 104.40 109.62 114.84 120.06 125.28 130.50 135.72 140.94 146.16 151.38 156.60 161.82 167.04 172.26 177.48 182.70 187.92 193.14 198.36 203.58 208.80 214.02 219.24 224.46 229.68 234.90 240.12 245.34 250.56 255.78" y="178.5" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, Courier, monospace" font-size="9" fill="#06d395" xml:space="preserve">`w5lt3If}Ixs`                         -sl{|F|F|{t:</text>
+<text x="0.00 5.22 10.44 15.66 20.88 26.10 31.32 36.54 41.76 46.98 52.20 57.42 62.64 67.86 73.08 78.30 83.52 88.74 93.96 99.18 104.40 109.62 114.84 120.06 125.28 130.50 135.72 140.94 146.16 151.38 156.60 161.82 167.04 172.26 177.48 182.70 187.92 193.14 198.36 203.58 208.80 214.02 219.24 224.46 229.68 234.90 240.12 245.34 250.56 255.78" y="188.5" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, Courier, monospace" font-size="9" fill="#06d395" xml:space="preserve">`2ot3If}fla?        ./((7JvTs?z*cr!&lt;&lt;;;T1F((7((}l&apos;</text>
+<text x="0.00 5.22 10.44 15.66 20.88 26.10 31.32 36.54 41.76 46.98 52.20 57.42 62.64 67.86 73.08 78.30 83.52 88.74 93.96 99.18 104.40 109.62 114.84 120.06 125.28 130.50 135.72 140.94 146.16 151.38 156.60 161.82 167.04 172.26 177.48 182.70 187.92 193.14 198.36 203.58 208.80 214.02 219.24 224.46 229.68 234.90 240.12 245.34 250.56 255.78" y="198.5" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, Courier, monospace" font-size="9" fill="#06d395" xml:space="preserve">`a[3ffflyjF&apos;      -?uhpd6w2yYo[tI}i()TL(|77J7(tn(`</text>
+<text x="0.00 5.22 10.44 15.66 20.88 26.10 31.32 36.54 41.76 46.98 52.20 57.42 62.64 67.86 73.08 78.30 83.52 88.74 93.96 99.18 104.40 109.62 114.84 120.06 125.28 130.50 135.72 140.94 146.16 151.38 156.60 161.82 167.04 172.26 177.48 182.70 187.92 193.14 198.36 203.58 208.80 214.02 219.24 224.46 229.68 234.90 240.12 245.34 250.56 255.78" y="208.5" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, Courier, monospace" font-size="9" fill="#06d395" xml:space="preserve">`Yufflayic&apos;     -)[UHE[t3f}iF(JvTsz/cr!T7)v73nic_ </text>
+<text x="0.00 5.22 10.44 15.66 20.88 26.10 31.32 36.54 41.76 46.98 52.20 57.42 62.64 67.86 73.08 78.30 83.52 88.74 93.96 99.18 104.40 109.62 114.84 120.06 125.28 130.50 135.72 140.94 146.16 151.38 156.60 161.82 167.04 172.26 177.48 182.70 187.92 193.14 198.36 203.58 208.80 214.02 219.24 224.46 229.68 234.90 240.12 245.34 250.56 255.78" y="218.5" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, Courier, monospace" font-size="9" fill="#06d395" xml:space="preserve">`Z1[yyF*-     -TxDmqe[lt3}CFF(J)L?z/cr+?)J}t(*:   </text>
+<text x="0.00 5.22 10.44 15.66 20.88 26.10 31.32 36.54 41.76 46.98 52.20 57.42 62.64 67.86 73.08 78.30 83.52 88.74 93.96 99.18 104.40 109.62 114.84 120.06 125.28 130.50 135.72 140.94 146.16 151.38 156.60 161.82 167.04 172.26 177.48 182.70 187.92 193.14 198.36 203.58 208.80 214.02 219.24 224.46 229.68 234.90 240.12 245.34 250.56 255.78" y="228.5" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, Courier, monospace" font-size="9" fill="#06d395" xml:space="preserve">`ey5(c.     .?Z8$]YxZon[t3fCiF7)vL?z*r+?ifJc:     </text>
+<text x="0.00 5.22 10.44 15.66 20.88 26.10 31.32 36.54 41.76 46.98 52.20 57.42 62.64 67.86 73.08 78.30 83.52 88.74 93.96 99.18 104.40 109.62 114.84 120.06 125.28 130.50 135.72 140.94 146.16 151.38 156.60 161.82 167.04 172.26 177.48 182.70 187.92 193.14 198.36 203.58 208.80 214.02 219.24 224.46 229.68 234.90 240.12 245.34 250.56 255.78" y="238.5" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, Courier, monospace" font-size="9" fill="#06d395" xml:space="preserve">`J)+.      .sSwdDmXUO4hkSax5outI}F()TLL7T!:       </text>
+<text x="0.00 5.22 10.44 15.66 20.88 26.10 31.32 36.54 41.76 46.98 52.20 57.42 62.64 67.86 73.08 78.30 83.52 88.74 93.96 99.18 104.40 109.62 114.84 120.06 125.28 130.50 135.72 140.94 146.16 151.38 156.60 161.82 167.04 172.26 177.48 182.70 187.92 193.14 198.36 203.58 208.80 214.02 219.24 224.46 229.68 234.90 240.12 245.34 250.56 255.78" y="248.5" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, Courier, monospace" font-size="9" fill="#06d395" xml:space="preserve">                                                  </text>
     </svg>
   
   
