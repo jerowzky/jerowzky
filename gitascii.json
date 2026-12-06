@@ -11587,7 +11587,17 @@
       "config": {
         "layoutType": "hero",
         "accentColor": "#06d395",
-        "secondaryColor": "#b8c0bc"
+        "secondaryColor": "#b8c0bc",
+        "repoSortBy": "forks",
+        "selectedRepos": [
+          "PetShopApp",
+          "tic-tac-toe",
+          "sinalhan-document-issuance-system",
+          "incident-report-management-system",
+          "jerowzky",
+          "jacliner-bus-reservation_system"
+        ],
+        "maxRepos": 6
       },
       "locked": false,
       "visible": true,
