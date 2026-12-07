@@ -5,7 +5,7 @@
       "name": "Terminal-info Widget",
       "position": {
         "x": 324,
-        "y": 125
+        "y": 137
       },
       "size": {
         "width": 460,
@@ -40,7 +40,7 @@
       "name": "Languages Widget",
       "position": {
         "x": 16,
-        "y": 742
+        "y": 682
       },
       "size": {
         "width": 496,
@@ -76,7 +76,7 @@
       "name": "Tech-stack Widget",
       "position": {
         "x": 324,
-        "y": 328
+        "y": 336
       },
       "size": {
         "width": 460,
@@ -112,7 +112,7 @@
       "name": "Asciiprofile-portrait Widget",
       "position": {
         "x": 16,
-        "y": 88
+        "y": 96
       },
       "size": {
         "width": 300,
@@ -11614,11 +11614,11 @@
       "name": "Contribution-snake Widget",
       "position": {
         "x": 16,
-        "y": 480
+        "y": 488
       },
       "size": {
         "width": 768,
-        "height": 250
+        "height": 184
       },
       "config": {
         "showTitle": false
@@ -11633,7 +11633,7 @@
       "name": "Header Widget",
       "position": {
         "x": 16,
-        "y": 26
+        "y": 34
       },
       "size": {
         "width": 768,
@@ -11652,7 +11652,7 @@
       "name": "Ascii-art Widget",
       "position": {
         "x": 544,
-        "y": 730
+        "y": 670
       },
       "size": {
         "width": 220,
