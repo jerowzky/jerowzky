@@ -2,6 +2,12 @@ name: Update GitAscii
 
 on:
   workflow_dispatch:
+  push:
+    paths:
+      - 'gitascii.json'
+      - '.github/workflows/update-gitascii.yml'
+  schedule:
+    - cron: '0 16 * * *'
 
 permissions:
   contents: write
