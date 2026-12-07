@@ -1,3 +1,4 @@
+
 name: Update GitAscii
 
 on:
@@ -25,3 +26,34 @@ jobs:
         uses: Igorcbraz/GitAscii/action@main
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Checkout GitAscii Branch
+        uses: actions/checkout@v4
+        with:
+          ref: gitascii
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Change Light Mode Background
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+
+          file = Path("profiles/default/light.svg")
+          svg = file.read_text()
+
+          old = '<rect class="" width="800" height="966" fill="#ffffff" rx="5" />'
+          new = '<rect class="" width="800" height="966" fill="#060606" rx="5" />'
+
+          if old not in svg:
+              raise SystemExit("Expected background rectangle was not found.")
+
+          file.write_text(svg.replace(old, new, 1))
+          PY
+
+      - name: Commit Background Change
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add profiles/default/light.svg
+          git diff --cached --quiet || git commit -m "Update light mode SVG background"
+          git push
