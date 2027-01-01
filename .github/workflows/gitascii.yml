@@ -3,10 +3,12 @@ name: Update GitAscii
 
 on:
   workflow_dispatch:
+
   push:
     paths:
       - 'gitascii.json'
       - '.github/workflows/update-gitascii.yml'
+
   schedule:
     - cron: '0 16 * * *'
 
@@ -18,9 +20,16 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
+
+  # ==========================================
+  # JOB 1: GENERATE GITASCII PROFILE
+  # ==========================================
+
   publish:
+    name: Update GitAscii Profile
     runs-on: ubuntu-latest
     timeout-minutes: 5
+
     steps:
       - name: Generate and Publish GitAscii SVGs
         uses: Igorcbraz/GitAscii/action@main
@@ -40,19 +49,65 @@ jobs:
           from pathlib import Path
 
           file = Path("profiles/default/light.svg")
+
+          if not file.exists():
+              raise SystemExit("Light SVG not found.")
+
           svg = file.read_text()
+
           pattern = re.compile(
               r'(<rect class="" width="800" height="\d+" fill=")#[0-9a-fA-F]{6}(" rx="5" />)'
           )
+
           if not pattern.search(svg):
-              raise SystemExit("Background rectangle not found (SVG structure changed).")
-          file.write_text(pattern.sub(r'\1#060606\2', svg, count=1))
+              raise SystemExit("Background rectangle not found.")
+
+          updated = pattern.sub(r'\1#060606\2', svg, count=1)
+
+          if updated != svg:
+              file.write_text(updated)
+              print("Background updated to #060606.")
+          else:
+              print("Background already uses #060606.")
           PY
 
       - name: Commit Background Change
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
           git add profiles/default/light.svg
-          git diff --cached --quiet || git commit -m "Update light mode SVG background"
-          git push
+
+          if ! git diff --cached --quiet; then
+            git commit -m "Update light mode SVG background"
+            git push origin HEAD:gitascii
+          else
+            echo "No background changes to commit."
+          fi
+
+  # ==========================================
+  # JOB 2: GENERATE CONTRIBUTION SNAKE
+  # ==========================================
+
+  snake:
+    name: Generate Contribution Snake
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+
+    steps:
+      - name: Generate Snake Animation
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: jerowzky
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          outputs: |
+            dist/github-contribution-grid-snake.svg
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+
+      - name: Publish Snake SVGs
+        uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
