@@ -6,7 +6,8 @@ on:
   push:
     paths:
       - 'gitascii.json'
-      - '.github/workflows/update-gitascii.yml'
+      - '.github/workflows/gitascii.yml'
+      - '.github/actions/**'
   schedule:
     - cron: '0 16 * * *'
 
@@ -21,9 +22,13 @@ jobs:
   publish:
     runs-on: ubuntu-latest
     timeout-minutes: 5
+
     steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
       - name: Generate and Publish GitAscii SVGs
-        uses: Igorcbraz/GitAscii/action@main
+        uses: ./.github/actions
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
 
@@ -41,11 +46,14 @@ jobs:
 
           file = Path("profiles/default/light.svg")
           svg = file.read_text()
+
           pattern = re.compile(
               r'(<rect class="" width="800" height="\d+" fill=")#[0-9a-fA-F]{6}(" rx="5" />)'
           )
+
           if not pattern.search(svg):
               raise SystemExit("Background rectangle not found (SVG structure changed).")
+
           file.write_text(pattern.sub(r'\1#060606\2', svg, count=1))
           PY
 
